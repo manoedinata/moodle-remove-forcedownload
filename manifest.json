@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Moodle PDF In-Browser Viewer",
+  "version": "1.0",
+  "description": "Finds Moodle links with 'forcedownload=1' and removes it to allow viewing PDFs in the browser.",
+  "content_scripts": [
+    {
+      "matches": ["*://*/mod/resource/view.php*", "*://*/mod/assign/view.php*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
